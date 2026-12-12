@@ -14,10 +14,10 @@ cd $(git rev-parse --show-toplevel)
 
 # 方式 1：安裝到目前專案
 mkdir -p .claude/skills
-git clone https://github.com/tboydar/colleague-skill .claude/skills/create-colleague
+git clone https://github.com/tboydar/colleague-skill-zh-tw .claude/skills/create-colleague
 
 # 方式 2：安裝到全域（所有專案都能用）
-git clone https://github.com/tboydar/colleague-skill ~/.claude/skills/create-colleague
+git clone https://github.com/tboydar/colleague-skill-zh-tw ~/.claude/skills/create-colleague
 ```
 
 然後在 Claude Code 中說 `/create-colleague` 即可啟動。
@@ -30,7 +30,7 @@ git clone https://github.com/tboydar/colleague-skill ~/.claude/skills/create-col
 
 ```bash
 # Clone 到 OpenClaw 的 skills 目錄
-git clone https://github.com/tboydar/colleague-skill ~/.openclaw/workspace/skills/create-colleague
+git clone https://github.com/tboydar/colleague-skill-zh-tw ~/.openclaw/workspace/skills/create-colleague
 ```
 
 重啟 OpenClaw session，說 `/create-colleague` 啟動。

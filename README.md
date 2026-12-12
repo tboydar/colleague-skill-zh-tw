@@ -2,7 +2,7 @@
 
 # 同事.skill
 
-> *「你們搞大模型的就是碼奸——前端的飯碗已經砸了，接下來要砸後端、測試、維運、資安、IC，最後連自己都砸掉，害死全人類。」*
+> **台灣版**　以 [titanwings/distilly](https://github.com/titanwings/distilly) 為基礎，將交接流程改寫成繁體中文，並整理 LINE、Discord、Teams 文字匯出與 Slack 的使用方式。可先看[工作範例](colleagues/example_ahua/work.md)和[安裝說明](INSTALL.md)。實際操作請限用經授權且已去識別的資料。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://python.org)
@@ -74,16 +74,16 @@
 ```bash
 # 安裝到目前專案（在 git 倉庫根目錄執行）
 mkdir -p .claude/skills
-git clone https://github.com/tboydar/colleague-skill .claude/skills/create-colleague
+git clone https://github.com/tboydar/colleague-skill-zh-tw .claude/skills/create-colleague
 
 # 或安裝到全域（所有專案都能用）
-git clone https://github.com/tboydar/colleague-skill ~/.claude/skills/create-colleague
+git clone https://github.com/tboydar/colleague-skill-zh-tw ~/.claude/skills/create-colleague
 ```
 
 ### OpenClaw
 
 ```bash
-git clone https://github.com/tboydar/colleague-skill ~/.openclaw/workspace/skills/create-colleague
+git clone https://github.com/tboydar/colleague-skill-zh-tw ~/.openclaw/workspace/skills/create-colleague
 ```
 
 ### 相依套件（選用）
@@ -220,11 +220,11 @@ create-colleague/
 
 ## Star History
 
-<a href="https://www.star-history.com/?repos=tboydar%2Fcolleague-skill&type=date&legend=top-left">
+<a href="https://www.star-history.com/?repos=tboydar%2Fcolleague-skill-zh-tw&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=tboydar/colleague-skill&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=tboydar/colleague-skill&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=tboydar/colleague-skill&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=tboydar/colleague-skill-zh-tw&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=tboydar/colleague-skill-zh-tw&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=tboydar/colleague-skill-zh-tw&type=date&legend=top-left" />
  </picture>
 </a>
 
@@ -232,6 +232,6 @@ create-colleague/
 
 <div align="center">
 
-MIT License · 台灣在地化 fork，原始專案 © [titanwings](https://github.com/titanwings/colleague-skill)
+MIT License · 台灣在地化 fork，原始專案 © [titanwings](https://github.com/titanwings/distilly)
 
 </div>

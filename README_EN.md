@@ -2,7 +2,7 @@
 
 # colleague.skill (Taiwan Edition)
 
-> *"You AI guys are traitors to the codebase — you've already killed frontend, now you're coming for backend, QA, ops, infosec, chip design, and eventually yourselves and all of humanity"*
+> **Taiwan edition** of [titanwings/distilly](https://github.com/titanwings/distilly). This fork adapts handover prompts for Taiwan and documents LINE, Discord, Teams and Slack workflows. Start with the [example work profile](colleagues/example_ahua/work.md) and [installation guide](INSTALL.md). Use only authorized, de-identified material.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://python.org)
@@ -74,16 +74,16 @@ and get an **AI Skill that actually works like them**
 ```bash
 # Install to current project (run at git repo root)
 mkdir -p .claude/skills
-git clone https://github.com/tboydar/colleague-skill .claude/skills/create-colleague
+git clone https://github.com/tboydar/colleague-skill-zh-tw .claude/skills/create-colleague
 
 # Or install globally (available in all projects)
-git clone https://github.com/tboydar/colleague-skill ~/.claude/skills/create-colleague
+git clone https://github.com/tboydar/colleague-skill-zh-tw ~/.claude/skills/create-colleague
 ```
 
 ### OpenClaw
 
 ```bash
-git clone https://github.com/tboydar/colleague-skill ~/.openclaw/workspace/skills/create-colleague
+git clone https://github.com/tboydar/colleague-skill-zh-tw ~/.openclaw/workspace/skills/create-colleague
 ```
 
 ### Dependencies (optional)
@@ -229,11 +229,11 @@ create-colleague/
 
 ## Star History
 
-<a href="https://www.star-history.com/?repos=tboydar%2Fcolleague-skill&type=date&legend=top-left">
+<a href="https://www.star-history.com/?repos=tboydar%2Fcolleague-skill-zh-tw&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=tboydar/colleague-skill&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=tboydar/colleague-skill&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=tboydar/colleague-skill&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=tboydar/colleague-skill-zh-tw&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=tboydar/colleague-skill-zh-tw&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=tboydar/colleague-skill-zh-tw&type=date&legend=top-left" />
  </picture>
 </a>
 
@@ -241,6 +241,6 @@ create-colleague/
 
 <div align="center">
 
-MIT License · Taiwan-localized fork, original project © [titanwings](https://github.com/titanwings/colleague-skill)
+MIT License · Taiwan-localized fork, original project © [titanwings](https://github.com/titanwings/distilly)
 
 </div>
